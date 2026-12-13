@@ -1,0 +1,5 @@
+/storage/
+/.runtime/
+.env
+.env.*
+*.log
